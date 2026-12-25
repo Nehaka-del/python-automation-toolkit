@@ -25,13 +25,13 @@ python -m tools.file_inventory .
 ## Development Roadmap
 
 - [x] File Inventory CLI
-- [ ] Automated unit testing
+- [x] Automated unit testing
 - [ ] Duplicate file detection
 - [ ] CSV report generation
 - [ ] JSON report generation
 - [ ] Recursive directory scanning
 - [ ] Log file analyzer
-- [ ] GitHub Actions integration
+- [x] GitHub Actions integration
 
 ## Requirements
 
@@ -60,3 +60,4 @@ python -m tools.duplicate_detector demo_duplicates
 - Duplicate file grouping
 - Redundant storage estimation
 - Read-only operation
+
