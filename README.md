@@ -43,3 +43,20 @@ No external packages required.
 
 Neha K A
 https://github.com/Nehaka-del
+
+## Duplicate File Detector
+
+Identifies duplicate files based on SHA-256 content hashing.
+
+### Usage
+
+python -m tools.duplicate_detector demo_duplicates
+
+### Features
+
+- Content-based duplicate detection
+- SHA-256 hashing
+- Memory-efficient chunked file reading
+- Duplicate file grouping
+- Redundant storage estimation
+- Read-only operation
