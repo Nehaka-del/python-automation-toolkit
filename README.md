@@ -30,7 +30,7 @@ python -m tools.file_inventory .
 - [x] CSV report generation
 - [x] JSON report generation
 - [x] Recursive directory scanning
-- [ ] Log file analyzer
+- [x] Log file analyzer
 - [x] GitHub Actions integration
 
 ## Requirements
@@ -63,3 +63,18 @@ python -m tools.duplicate_detector demo_duplicates
 
 
 
+
+
+## Authentication Log Analyzer
+
+A defensive cybersecurity utility that analyzes CSV authentication logs.
+
+Features:
+- Successful and failed login counts
+- IP address validation
+- Configurable failed-login thresholds
+- Identification of records requiring manual review
+
+Usage:
+
+python -m tools.log_analyzer demo_logs/auth_logs.csv --threshold 3
