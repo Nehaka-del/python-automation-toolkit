@@ -78,3 +78,17 @@ Features:
 Usage:
 
 python -m tools.log_analyzer demo_logs/auth_logs.csv --threshold 3
+
+## Unified Command-Line Interface
+
+Run all toolkit utilities through a single CLI.
+
+| Command | Purpose |
+|---|---|
+| python -m tools | Display help |
+| python -m tools inventory . | Analyze files |
+| python -m tools duplicates demo_duplicates | Find duplicates |
+| python -m tools report demo_duplicates | Generate reports |
+| python -m tools logs demo_logs/auth_logs.csv | Analyze login logs |
+
+Use --help after a tool command to view its available arguments.
