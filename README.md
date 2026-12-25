@@ -27,8 +27,8 @@ python -m tools.file_inventory .
 - [x] File Inventory CLI
 - [x] Automated unit testing
 - [ ] Duplicate file detection
-- [ ] CSV report generation
-- [ ] JSON report generation
+- [x] CSV report generation
+- [x] JSON report generation
 - [ ] Recursive directory scanning
 - [ ] Log file analyzer
 - [x] GitHub Actions integration
@@ -60,4 +60,5 @@ python -m tools.duplicate_detector demo_duplicates
 - Duplicate file grouping
 - Redundant storage estimation
 - Read-only operation
+
 
