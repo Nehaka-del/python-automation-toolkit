@@ -1,2 +1,45 @@
-# python-automation-toolkit
-Collection of practical Python automation tools, command-line utilities and productivity scripts.
+﻿# Python Automation Toolkit
+
+A collection of practical Python automation tools and command-line utilities.
+
+## Available Tools
+
+### File Inventory CLI
+
+Analyzes a directory and summarizes file counts and storage usage by extension.
+
+## Features
+
+- Directory analysis
+- File extension classification
+- Storage usage calculation
+- Command-line arguments
+- Read-only operation
+
+## Usage
+
+Run the following command from the repository root:
+
+python -m tools.file_inventory .
+
+## Development Roadmap
+
+- [x] File Inventory CLI
+- [ ] Automated unit testing
+- [ ] Duplicate file detection
+- [ ] CSV report generation
+- [ ] JSON report generation
+- [ ] Recursive directory scanning
+- [ ] Log file analyzer
+- [ ] GitHub Actions integration
+
+## Requirements
+
+Python 3.10 or later.
+
+No external packages required.
+
+## Author
+
+Neha K A
+https://github.com/Nehaka-del
